@@ -1,4 +1,3 @@
-#### `_Sidebar.md`
 ```markdown
 - [Home](Home)
 - [Getting Started](Getting-Started)
