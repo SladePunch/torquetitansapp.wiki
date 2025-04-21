@@ -4,7 +4,7 @@ This page provides a detailed breakdown of the steps to set up the Vehicle Maint
 
 Before starting, ensure you have the following:
 
-- **Java Development Kit (JDK)**: JDK 17 or later.
+- **Java Development Kit (JDK)**: JDK 22 or later.
 - **Eclipse IDE**: Configured with JavaFX support.
 - **JavaFX SDK**: Added as a modulepath in Eclipse.
 - **Oracle SQL Developer**: For running the backend database scripts.
