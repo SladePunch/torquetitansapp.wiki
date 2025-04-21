@@ -1,0 +1,17 @@
+- **Admin Dashboard**:
+  - View current jobs and recently completed services.
+  - Manage customers (add, edit, delete).
+  - Manage vehicles for each customer (add, edit, delete).
+  - Assign mechanics to vehicles for service tasks.
+  - Search customers by name, email, or phone.
+  - View detailed service history for each vehicle.
+- **Mechanic Dashboard**:
+  - View pending and ongoing tasks assigned to the mechanic.
+  - Mark tasks as ongoing or complete.
+  - View completed tasks.
+- **Styling**:
+  - Consistent, modern UI with a blue gradient theme.
+  - Color-coded buttons for different actions (e.g., green for login, red for logout, teal for refresh).
+  - Responsive tables and interactive elements with hover and press effects.
+- **Validation**:
+  - Input validation for adding/editing customers and vehicles (e.g., email format, phone number digits, vehicle year).
