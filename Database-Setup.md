@@ -121,7 +121,3 @@ This step ensures that the database has been set up correctly and contains the n
    - Example: Check the `CUSTOMERS` table:
      ```sql
      SELECT * FROM CUSTOMERS;
-Confirm that sample customers are present (as inserted by TableCreation.sql).
-Verify Vehicle Data:
-Query the VEHICLE table:
-sql
