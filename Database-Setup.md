@@ -1,5 +1,3 @@
-# Database Setup
-
 This section guides you through setting up the Oracle database for the Vehicle Maintenance App. The app uses an Oracle database with Hibernate for persistence, and the backend includes tables, stored procedures, packages, sequences, triggers, and indexes to support the app’s functionality.
 
 ## Prerequisites
